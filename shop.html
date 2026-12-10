@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop All Products | BongoraBD — Online Shopping in Bangladesh</title>
+<meta name="description" content="Shop groceries, fashion, electronics, beauty & home essentials on BongoraBD, a multivendor e-commerce website in Bangladesh. Developed by Md Sourov Sarker.">
+<meta name="author" content="Md Sourov Sarker">
+<meta name="keywords" content="BongoraBD, Sourov, Sourov Sarker, Md Sourov Sarker, shop Bangladesh, online shopping Bangladesh">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shop All Products | BongoraBD">
+<meta property="og:description" content="Groceries, fashion, electronics & more — delivered across Bangladesh.">
+<meta property="og:site_name" content="BongoraBD">
+<!-- TODO: set canonical and og:url to your real domain when it is connected. -->
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="container header-inner">
+<a class="logo" href="index.html" aria-label="BongoraBD home">
+<!-- LOGO: user-provided logo — green hexagon with white B-shaped shopping cart (assets/logo.png). Replace that file to change the logo. -->
+<img src="assets/logo.png" alt="BongoraBD logo" class="logo-img">
+<span>BongoraBD</span></a>
+<button id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="main-nav">Menu</button>
+<nav id="main-nav" class="main-nav" aria-label="Main navigation">
+<a href="index.html">Home</a><a href="shop.html" aria-current="page">Shop</a><a href="vendors.html">Vendors</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</nav>
+<a class="cart-link" href="cart.html">Cart <span class="cart-count" data-cart-count>0</span></a>
+</div></header>
+<main id="main" class="container">
+<section class="section" aria-labelledby="shop-title">
+<h1 id="shop-title">Shop all products</h1>
+<p class="muted">Multivendor shopping in Bangladesh — groceries, fashion, electronics &amp; more.</p>
+<p class="demo-note">Demo products — sample prices in BDT, not real listings.</p>
+<label for="shop-search">Search products</label>
+<input type="search" id="shop-search" placeholder="Search, e.g. headphones" autocomplete="off">
+<div style="margin-top:14px" role="group" aria-label="Filter by category">
+<button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+<button type="button" class="chip" data-filter="groceries" aria-pressed="false">Groceries</button>
+<button type="button" class="chip" data-filter="fashion" aria-pressed="false">Fashion</button>
+<button type="button" class="chip" data-filter="electronics" aria-pressed="false">Electronics</button>
+<button type="button" class="chip" data-filter="beauty" aria-pressed="false">Beauty</button>
+<button type="button" class="chip" data-filter="home" aria-pressed="false">Home</button>
+</div>
+<div class="grid" style="margin-top:20px">
+<article class="card" data-product data-category="groceries"><div class="thumb" aria-hidden="true">🧺</div><div class="card-body"><span class="badge">Groceries</span><h3>Fresh Grocery Basket</h3><p class="muted">Seasonal vegetables &amp; everyday staples.</p><p class="price">৳499 <small>sample price</small></p><button type="button" class="btn" data-add-to-cart data-id="grocery-basket" data-name="Fresh Grocery Basket" data-price="499">Add to Cart</button></div></article>
+<article class="card" data-product data-category="groceries"><div class="thumb" aria-hidden="true">🥦</div><div class="card-body"><span class="badge">Groceries</span><h3>Organic Veggies Pack</h3><p class="muted">Broccoli, tomato &amp; leafy greens.</p><p class="price">৳299 <small>sample price</small></p><button type="button" class="btn" data-add-to-cart data-id="veggies-pack" data-name="Organic Veggies Pack" data-price="299">Add to Cart</button></div></article>
+<article class="card" data-product data-category="fashion"><div class="thumb" aria-hidden="true">👟</div><div class="card-body"><span class="badge">Fashion</span><h3>White Running Shoes</h3><p class="muted">Light, comfortable everyday trainers.</p><p class="price">৳1,499 <small>sample price</small></p><button type="button" class="btn" data-add-to-cart data-id="running-shoes" data-name="White Running Shoes" data-price="1499">Add to Cart</button></div></article>
+<article class="card" data-product data-category="fashion"><div class="thumb" aria-hidden="true">👜</div><div class="card-body"><span class="badge">Fashion</span><h3>Cotton Tote Bag</h3><p class="muted">Durable, washable everyday tote.</p><p class="price">৳349 <small>sample price</small></p><button type="button" class="btn" data-add-to-cart data-id="tote-bag" data-name="Cotton Tote Bag" data-price="349">Add to Cart</button></div></article>
+<article class="card" data-product data-category="electronics"><div class="thumb" aria-hidden="true">🎧</div><div class="card-body"><span class="badge">Electronics</span><h3>Wireless Headphones</h3><p class="muted">Clear sound, all-day comfort.</p><p class="price">৳1,999 <small>sample price</small></p><button type="button" class="btn" data-add-to-cart data-id="headphones" data-name="Wireless Headphones" data-price="1999">Add to Cart</button> <a href="product.html">Details</a></div></article>
+<article class="card" data-product data-category="electronics"><div class="thumb" aria-hidden="true">🔌</div><div class="card-body"><span class="badge">Electronics</span><h3>Wireless Earbuds</h3><p class="muted">Compact earbuds with charging case.</p><p class="price">৳1,299 <small>sample price</small></p><button type="button" class="btn" data-add-to-cart data-id="earbuds" data-name="Wireless Earbuds" data-price="1299">Add to Cart</button></div></article>
+<article class="card" data-product data-category="beauty"><div class="thumb" aria-hidden="true">🧴</div><div class="card-body"><span class="badge">Beauty</span><h3>Skincare Serum</h3><p class="muted">Light, everyday glow serum.</p><p class="price">৳899 <small>sample price</small></p><button type="button" class="btn" data-add-to-cart data-id="serum" data-name="Skincare Serum" data-price="899">Add to Cart</button></div></article>
+<article class="card" data-product data-category="home"><div class="thumb" aria-hidden="true">🏠</div><div class="card-body"><span class="badge">Home</span><h3>Kitchen Essentials Set</h3><p class="muted">Everyday kitchen basics in one set.</p><p class="price">৳1,199 <small>sample price</small></p><button type="button" class="btn" data-add-to-cart data-id="kitchen-set" data-name="Kitchen Essentials Set" data-price="1199">Add to Cart</button></div></article>
+</div>
+</section>
+</main>
+<footer class="site-footer"><div class="container">
+<div class="footer-grid">
+<div><h3>BongoraBD</h3><p>Multivendor e-commerce website in Bangladesh. Your Everyday Essentials, Delivered.</p></div>
+<div><h3>Shop</h3><p><a href="shop.html">All products</a><br><a href="vendors.html">Our vendors</a><br><a href="cart.html">Your cart</a></p></div>
+<div><h3>Help</h3><p><a href="about.html">About us</a><br><a href="contact.html">Contact</a><br><a href="checkout.html">Checkout</a></p></div>
+</div>
+<p class="dev-credit">Developed by <strong>Md Sourov Sarker</strong> — <strong>Sourov Sarker</strong> (Sourov), Professional Web Developer with 5 years of experience, working with deshi (Bangladeshi) and bideshi (foreign) clients from many countries.<br>© 2026 BongoraBD. All rights reserved.</p>
+</div></footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="script.js" defer></script>
+</body>
+</html>

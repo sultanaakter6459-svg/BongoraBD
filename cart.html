@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Cart | BongoraBD</title>
+<meta name="description" content="Review your BongoraBD cart. Multivendor e-commerce in Bangladesh. Developed by Md Sourov Sarker.">
+<meta name="author" content="Md Sourov Sarker">
+<meta name="keywords" content="BongoraBD, Sourov, Sourov Sarker, Md Sourov Sarker, cart Bangladesh">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Your Cart | BongoraBD">
+<meta property="og:description" content="Review your BongoraBD cart before checkout.">
+<meta property="og:site_name" content="BongoraBD">
+<!-- TODO: set canonical and og:url to your real domain when it is connected. -->
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="container header-inner">
+<a class="logo" href="index.html" aria-label="BongoraBD home">
+<!-- LOGO: user-provided logo — green hexagon with white B-shaped shopping cart (assets/logo.png). Replace that file to change the logo. -->
+<img src="assets/logo.png" alt="BongoraBD logo" class="logo-img">
+<span>BongoraBD</span></a>
+<button id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="main-nav">Menu</button>
+<nav id="main-nav" class="main-nav" aria-label="Main navigation">
+<a href="index.html">Home</a><a href="shop.html">Shop</a><a href="vendors.html">Vendors</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</nav>
+<a class="cart-link" href="cart.html" aria-current="page">Cart <span class="cart-count" data-cart-count>0</span></a>
+</div></header>
+<main id="main" class="container">
+<section class="section" aria-labelledby="cart-title">
+<h1 id="cart-title">Your cart</h1>
+<p id="cart-empty">Your cart is empty. <a href="shop.html">Browse products →</a></p>
+<table aria-label="Shopping cart">
+<thead><tr><th>Product</th><th>Price</th><th>Quantity</th><th>Total</th><th></th></tr></thead>
+<tbody id="cart-items"></tbody>
+<tfoot><tr><th colspan="3">Total</th><th id="cart-total">৳0</th><th></th></tr></tfoot>
+</table>
+<div class="btn-row">
+<a class="btn" href="checkout.html">Proceed to Checkout →</a>
+<a class="btn btn-outline" href="shop.html">Continue Shopping</a>
+<button type="button" class="btn btn-outline" data-cart-clear>Clear Cart</button>
+</div>
+<p class="demo-note">Demo cart — items are saved only in your browser (localStorage). Prices are sample prices in BDT.</p>
+</section>
+</main>
+<footer class="site-footer"><div class="container">
+<div class="footer-grid">
+<div><h3>BongoraBD</h3><p>Multivendor e-commerce website in Bangladesh. Your Everyday Essentials, Delivered.</p></div>
+<div><h3>Shop</h3><p><a href="shop.html">All products</a><br><a href="vendors.html">Our vendors</a><br><a href="cart.html">Your cart</a></p></div>
+<div><h3>Help</h3><p><a href="about.html">About us</a><br><a href="contact.html">Contact</a><br><a href="checkout.html">Checkout</a></p></div>
+</div>
+<p class="dev-credit">Developed by <strong>Md Sourov Sarker</strong> — <strong>Sourov Sarker</strong> (Sourov), Professional Web Developer with 5 years of experience, working with deshi (Bangladeshi) and bideshi (foreign) clients from many countries.<br>© 2026 BongoraBD. All rights reserved.</p>
+</div></footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# BongoraBD robots.txt
+User-agent: *
+Allow: /
+Disallow: /cart.html
+Disallow: /checkout.html
+
+# TODO: replace YOUR-DOMAIN with your real domain before going live.
+Sitemap: https://YOUR-DOMAIN/sitemap.xml
